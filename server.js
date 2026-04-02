@@ -4,7 +4,7 @@ const integrations = require('./config/integrations');
 const { forwardToDestinations } = require('./src/lib/forwarder');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = 3031;
 
 // Accept JSON and other payloads (Discourse may send different content-types)
 app.use(express.json({ type: '*/*' }));
